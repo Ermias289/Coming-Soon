@@ -1,132 +1,416 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Zoe Techs — Coming Soon</title>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --amber: #FFC107;
-      --black: #000;
-      --white: #fff;
-    }
-
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    body, html {
-      height: 100%;
-      font-family: 'Montserrat', sans-serif;
-    }
-
-    body {
-      background: url('back.jpg') no-repeat center center/cover;
-      position: relative;
-      overflow: hidden;
-    }
-
-    /* Animated colorful background overlay (for texts only) */
-    .animated-bg {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background: linear-gradient(-45deg, rgba(255,193,7,0.3), rgba(255,255,255,0.15), rgba(0,0,0,0.2), rgba(255,193,7,0.25));
-      background-size: 300% 300%;
-      animation: gradientFlow 10s ease infinite;
-      z-index: 1;
-    }
-
-    @keyframes gradientFlow {
-      0% { background-position: 0% 50%; }
-      50% { background-position: 100% 50%; }
-      100% { background-position: 0% 50%; }
-    }
-
-    .content {
-      position: relative;
-      z-index: 2;
-      height: 100%;
-      width: 100%;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      color: var(--white);
-      padding: 20px;
-      backdrop-filter: blur(4px);
-    }
-
-    .brand {
-      font-size: 8em;
-      color: var(--amber);
-      text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
-      font-weight: 700;
-      margin-bottom: 10px;
-      animation: fadeInDown 2s ease-out;
-    }
-
-    .coming-soon {
-      font-size: 2.5em;
-      color: var(--white);
-      margin-bottom: 15px;
-      text-shadow: 1px 1px 5px #000;
-      animation: fadeInUp 2s ease-out 0.5s backwards;
-    }
-
-    .slogan {
-      font-size: 1.5em;
-      font-weight: 400;
-      color: #eeeeee;
-      animation: fadeInUp 2s ease-out 1s backwards;
-    }
-
-    footer {
-      position: absolute;
-      bottom: 20px;
-      color: #ddd;
-      font-size: 0.9em;
-      text-align: center;
-      z-index: 2;
-      width: 100%;
-    }
-
-    @keyframes fadeInDown {
-      0% {opacity: 0; transform: translateY(-50px);}
-      100% {opacity: 1; transform: translateY(0);}
-    }
-
-    @keyframes fadeInUp {
-      0% {opacity: 0; transform: translateY(50px);}
-      100% {opacity: 1; transform: translateY(0);}
-    }
-
-    @media (max-width: 768px) {
-      .brand { font-size: 3em; }
-      .coming-soon { font-size: 2em; }
-      .slogan { font-size: 1.2em; }
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zoe Techs Trading PLC - Make Life Easier</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="cursor-follower"></div>
 
-  <!-- Colorful animated overlay for text area -->
-  <div class="animated-bg"></div>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="logo.png" alt="Zoe Techs Trading PLC" class="logo">
+                <div class="logo-text">
+                    <span class="company-name">Zoe Techs</span>
+                    <span class="slogan">Make life easier</span>
+                </div>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About Us</a></li>
+                <li class="nav-item"><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li class="nav-item"><a href="#testimony" class="nav-link">Testimony</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
 
-  <!-- Main text content -->
-  <div class="content">
-    <div class="brand">Zoe Techs</div>
-    <div class="coming-soon">Coming Soon</div>
-    <div class="slogan">Make Life Easier</div>
-  </div>
+    <!-- Home Page -->
+    <main id="home" class="page active">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-background">
+                <div class="animated-shapes">
+                    <div class="shape shape-1"></div>
+                    <div class="shape shape-2"></div>
+                    <div class="shape shape-3"></div>
+                    <div class="shape shape-4"></div>
+                    <div class="shape shape-5"></div>
+                </div>
+            </div>
+            <div class="hero-content">
+                <h1 class="hero-title slide-in-left">We Make Life Easier Through Creative Technology</h1>
+                <p class="hero-subtitle slide-in-right">A full-service digital agency — Branding | Marketing | Design | IT Solutions</p>
+                <div class="hero-buttons slide-in-up">
+                    <button class="btn btn-primary">View Our Work</button>
+                    <button class="btn btn-secondary">Start a Project</button>
+                </div>
+            </div>
+        </section>
 
-  <footer>&copy; 2025 Zoe Techs. All rights reserved.</footer>
+        <!-- About Summary Section -->
+        <section class="about-summary">
+            <div class="container">
+                <h2 class="section-title slide-in-up">Who We Are</h2>
+                <p class="about-text slide-in-up">Zoe Techs is a full-service digital agency with over 15 years of experience, 120+ satisfied clients, and services ranging from digital marketing and branding to architectural design.</p>
+                <div class="stats-container">
+                    <div class="stat-item slide-in-left">
+                        <div class="stat-number" data-target="15">0</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                    <div class="stat-item slide-in-up">
+                        <div class="stat-number" data-target="120">0</div>
+                        <div class="stat-label">Satisfied Clients</div>
+                    </div>
+                    <div class="stat-item slide-in-up">
+                        <div class="stat-number" data-target="52">0</div>
+                        <div class="stat-label">Projects Completed</div>
+                    </div>
+                    <div class="stat-item slide-in-right">
+                        <div class="stat-number" data-target="12">0</div>
+                        <div class="stat-label">Awards Won</div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
+        <!-- Services Section -->
+        <section class="services">
+            <div class="container">
+                <h2 class="section-title slide-in-up">Our Services</h2>
+                <div class="services-grid">
+                    <div class="service-card slide-in-left">
+                        <div class="service-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3>Branding</h3>
+                        <p>Complete brand identity solutions that make your business stand out</p>
+                    </div>
+                    <div class="service-card slide-in-up">
+                        <div class="service-icon">
+                            <i class="fas fa-paint-brush"></i>
+                        </div>
+                        <h3>Graphic Design</h3>
+                        <p>Creative visual designs that communicate your message effectively</p>
+                    </div>
+                    <div class="service-card slide-in-right">
+                        <div class="service-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Web & Software Development</h3>
+                        <p>Custom web and software solutions tailored to your needs</p>
+                    </div>
+                    <div class="service-card slide-in-left">
+                        <div class="service-icon">
+                            <i class="fas fa-bullhorn"></i>
+                        </div>
+                        <h3>Digital Marketing</h3>
+                        <p>Strategic marketing campaigns that drive results and growth</p>
+                    </div>
+                    <div class="service-card slide-in-up">
+                        <div class="service-icon">
+                            <i class="fas fa-print"></i>
+                        </div>
+                        <h3>Printing & Packaging</h3>
+                        <p>High-quality printing and packaging solutions for your brand</p>
+                    </div>
+                    <div class="service-card slide-in-right">
+                        <div class="service-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h3>Architectural Visualization</h3>
+                        <p>3D visualization and architectural design services</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Client Logos Slider -->
+        <section class="clients">
+            <div class="container">
+                <h2 class="section-title slide-in-up">Trusted by Leading Brands</h2>
+                <div class="clients-slider">
+                    <div class="client-logo">Goose Engineering</div>
+                    <div class="client-logo">Dina Investment</div>
+                    <div class="client-logo">Ethio Minerals</div>
+                    <div class="client-logo">Afrina Mar</div>
+                    <div class="client-logo">Geter Clothing</div>
+                    <div class="client-logo">Kiyadur Solutions</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta">
+            <div class="container">
+                <h2 class="cta-title slide-in-up">Let's Build Your Brand Together</h2>
+                <button class="btn btn-primary btn-large slide-in-up">Talk to Us</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- About Us Page -->
+    <div id="about" class="page">
+        <section class="mission-vision">
+            <div class="container">
+                <h2 class="section-title">Our Mission & Vision</h2>
+                <p class="mission-text">We empower businesses with innovative branding and IT solutions. We aim to be a trusted partner, building long-term relationships that fuel client success.</p>
+            </div>
+        </section>
+
+        <section class="team">
+            <div class="container">
+                <h2 class="section-title">Meet Our Team</h2>
+                <div class="team-grid">
+                    <div class="team-member">
+                        <div class="member-card">
+                            <div class="member-image"></div>
+                            <h3>Yonas Molla</h3>
+                            <p>Creative Director</p>
+                        </div>
+                    </div>
+                    <div class="team-member">
+                        <div class="member-card">
+                            <div class="member-image"></div>
+                            <h3>Bereket Molla</h3>
+                            <p>Technical Lead</p>
+                        </div>
+                    </div>
+                    <div class="team-member">
+                        <div class="member-card">
+                            <div class="member-image"></div>
+                            <h3>Dawit Getachew</h3>
+                            <p>Marketing Specialist</p>
+                        </div>
+                    </div>
+                    <div class="team-member">
+                        <div class="member-card">
+                            <div class="member-image"></div>
+                            <h3>Melat Melaku</h3>
+                            <p>Design Lead</p>
+                        </div>
+                    </div>
+                    <div class="team-member">
+                        <div class="member-card">
+                            <div class="member-image"></div>
+                            <h3>Kaleab Miruts</h3>
+                            <p>Developer</p>
+                        </div>
+                    </div>
+                    <div class="team-member">
+                        <div class="member-card">
+                            <div class="member-image"></div>
+                            <h3>Senay Gebre</h3>
+                            <p>Project Manager</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="case-studies">
+            <div class="container">
+                <h2 class="section-title">Client Success Stories</h2>
+                <div class="case-studies-grid">
+                    <div class="case-study">
+                        <h3>Chemamba</h3>
+                        <p>Complete brand transformation and digital presence</p>
+                    </div>
+                    <div class="case-study">
+                        <h3>Tilet Hiking</h3>
+                        <p>Adventure brand identity and marketing strategy</p>
+                    </div>
+                    <div class="case-study">
+                        <h3>Laco Interiors</h3>
+                        <p>Interior design brand and portfolio website</p>
+                    </div>
+                    <div class="case-study">
+                        <h3>Tenesh Africa</h3>
+                        <p>Pan-African brand identity and digital platform</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Portfolio Page -->
+    <div id="portfolio" class="page">
+        <section class="portfolio-gallery">
+            <div class="container">
+                <h2 class="section-title">Our Work</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <div class="gallery-image"></div>
+                        <div class="gallery-overlay">
+                            <h3>Project Title</h3>
+                            <p>Project Description</p>
+                        </div>
+                    </div>
+                    <!-- More gallery items will be added dynamically -->
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Testimony Page -->
+    <div id="testimony" class="page">
+        <section class="testimonials">
+            <div class="container">
+                <h2 class="section-title">What Our Clients Say</h2>
+                <div class="testimonial-carousel">
+                    <div class="testimonial-item active">
+                        <div class="testimonial-content">
+                            <p>"Zoe Techs transformed our online identity. Excellent work!"</p>
+                            <div class="testimonial-author">
+                                <h4>Goose Engineering</h4>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-item">
+                        <div class="testimonial-content">
+                            <p>"They understand branding deeply and always deliver beautifully."</p>
+                            <div class="testimonial-author">
+                                <h4>Dina Investment</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-controls">
+                    <button class="testimonial-prev">&lt;</button>
+                    <button class="testimonial-next">&gt;</button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Contact Page -->
+    <div id="contact" class="page">
+        <section class="contact-form-section">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <select id="service" name="service" required>
+                            <option value="">Select a Service</option>
+                            <option value="branding">Branding</option>
+                            <option value="web-development">Web Development</option>
+                            <option value="digital-marketing">Digital Marketing</option>
+                            <option value="printing">Printing & Packaging</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <span class="btn-text">Send Message</span>
+                        <i class="fas fa-paper-plane btn-icon"></i>
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <section class="contact-info">
+            <div class="container">
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>22 Near Golagul Building, Addis Ababa, Ethiopia</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#testimony">Testimony</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul>
+                        <li>Branding</li>
+                        <li>Web Development</li>
+                        <li>Digital Marketing</li>
+                        <li>Printing & Packaging</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>22 Near Golagul Building<br>Addis Ababa, Ethiopia</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Zoe Techs Trading PLC. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Chatbot -->
+    <div class="chatbot-container">
+        <div class="chatbot-toggle" id="chatbotToggle">
+            <i class="fas fa-comments"></i>
+        </div>
+        <div class="chatbot-popup" id="chatbotPopup">
+            <div class="chatbot-header">
+                <h4>Chat with us</h4>
+                <button class="chatbot-close" id="chatbotClose">&times;</button>
+            </div>
+            <div class="chatbot-messages">
+                <div class="message bot-message">
+                    <p>Hello! How can we help you today?</p>
+                </div>
+            </div>
+            <div class="chatbot-input">
+                <input type="text" placeholder="Type your message..." id="chatInput">
+                <button id="sendMessage"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
